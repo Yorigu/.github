@@ -1,8 +1,10 @@
 # Yorigu
 
-Yorigu is a product family for platform-independent, agentless disaster recovery and migration across Oracle Cloud Infrastructure, Proxmox VE, and other infrastructure platforms.
+Yorigu is a Product Family for Disaster Recovery and Migration across modern infrastructure environments.
 
-Yorigu helps infrastructure teams protect and move physical servers, virtual machines, and DB systems without installing agents on source workloads.
+Yorigu helps organizations Protect and Move Physical Servers, Virtual Machines, and DB Systems across Cloud, On-Premises, and Virtualized Platforms without installing agents on source workloads.
+
+The product family includes Disaster Recovery and Migration workflows for Oracle Cloud Infrastructure, Proxmox VE, and other infrastructure targets, with lifecycle coverage for provisioning, synchronization, validation, failover, failback, dry-run, cutover, and rollback planning.
 
 - Website: https://yorigu.com
 - Contact: info@yorigu.com
